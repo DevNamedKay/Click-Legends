@@ -1,2 +1,7 @@
-# Click-Legends
-Click legends 
+print("Hello, this is Click Legends. This is a Roblox game made by DevNamedKay, evolving around clicking to rebirth and get as many clicks as you can.")
+print("This game was made in one night, so there are quite a lot of things that need adding.")
+print("The game is built 95% on scripts, 2% on GUI, and the rest on models (models are/will be under my Roblox account).")
+print("Please note the DataStore key has been changed in this version for obvious reasons.")
+print("Aside from this, this game is fully open-sourced and able to be used in your games.")
+print("Any issues? Let me know and I will fix them.")
+print("Please note this repo is being added too day by day so do not expect everything too be on here")
